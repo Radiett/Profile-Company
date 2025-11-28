@@ -1,0 +1,87 @@
+/* ------------------------------ */
+/* 🌈 NAVBAR STYLE */
+/* ------------------------------ */
+.navbar {
+  background: linear-gradient(90deg, #ffffff, #5b5b5b);
+  padding: 0.8rem 1rem;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+
+.navbar a {
+  color: rgb(0, 0, 0) !important;
+  font-weight: bold;
+  font-size: larger;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ffffff !important;
+}
+
+/* ------------------------------ */
+/* 🍔 HAMBURGER ICON (untuk mobile) */
+/* ------------------------------ */
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+/* ------------------------------ */
+/* 📱 RESPONSIVE MENU (untuk layar kecil) */
+/* ------------------------------ */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none !important;
+    flex-direction: column;
+    background: linear-gradient(90deg, #ffffff, #5b5b5b);
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    z-index: 999;
+  }
+}
+
+#menu-toggle:checked ~ .nav-links {
+  display: flex !important;
+}
+
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  color: black; /* ubah ke hitam biar kelihatan */
+  cursor: pointer;
+  background: none;
+  border: none;
+  z-index: 1001; /* pastikan di atas elemen lain */
+}
+
+
+/* ------------------------------ */
+/* 🧩 SECTION BACKGROUND (opsional) */
+/* ------------------------------ */
+.section-bg-light {
+  height: 100vh;
+  background: #f8f9fa;
+}
+
+.section-bg-gray {
+  height: 100vh;
+  background: #e9ecef;
+}
+
+.section-bg-dark {
+  height: 100vh;
+  background: #dee2e6;
+}

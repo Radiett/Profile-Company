@@ -1,0 +1,529 @@
+/* =========================================================
+   🌍 GLOBAL SETUP
+========================================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  color: #111;
+}
+
+/* =========================================================
+   🧭 NAVBAR
+========================================================= */
+.navbar {
+  background: linear-gradient(90deg, #757779, #313434);
+  padding: 0.8rem 1rem;
+}
+
+.navbar a {
+  color: white !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ffe082 !important;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+}
+
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+/* 📱 RESPONSIVE NAV */
+@media (max-width: 760px) {
+  .nav-links {
+    display: none !important;
+    flex-direction: column;
+    background: linear-gradient(90deg, #757779, #313434);
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+  }
+
+  #menu-toggle:checked ~ .nav-links {
+    display: flex !important;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links li:hover {
+    background-color: black;
+    border-radius: 5px;
+  }
+}
+
+/* =========================================================
+   👟 HERO SECTION (SEPATU)
+========================================================= */
+.nike {
+  position: absolute;
+  top: 14%;
+  left: 38%;
+  z-index: 200;
+  font-size: 100px;
+  font-weight: bolder;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  color: #000;
+  text-align: center;
+}
+
+.clor {
+  position: absolute;
+  top: 12%;
+  left: 22%;
+  width: 900px;
+  height: auto;
+}
+
+.foto-sepatu {
+  position: absolute;
+  top: 11%;
+  left: 30%;
+  width: 40%;
+  height: auto;
+  z-index: 200;
+  transform: scale(1);
+  transition: all 0.8s ease;
+}
+
+.foto-sepatu:hover {
+  transform: scale(1.1) translateY(-10px);
+  filter: brightness(1.1);
+}
+
+/* Garis dekoratif */
+  .sket {
+    position: absolute;
+    top: 66%;
+    left: 25%;
+    width: 50%;
+    height: 3px;
+    background: black;
+    border-radius: 10px;
+  }
+
+.garis {
+  position: absolute;
+  left: 43%;
+  width: 2px;
+  height: 12vw;
+  background: black;
+}
+
+@media (max-width: 1024px) {
+  .nike {
+    font-size: 50px;
+    top: 20%;
+    left: 20%;
+  }
+
+  .clor {
+    width: 400px;
+    left: 15px;
+    top: 20%;
+     }
+
+  .foto-sepatu {
+    width: 70%;
+    top: 20%;
+    left: 12%;
+  }
+
+  .text-about {
+    font-size: 22px;
+  }
+
+  .sket {
+  position: absolute;
+  top: 60%;
+  left: 10%;
+  width: 80%;
+  height: 2px;
+  background: black;
+  border-radius: 10px;
+}
+.ok {
+  display: flex;
+  flex-direction: column;
+}
+.klik {
+  position: absolute;
+  display: none;
+}
+.radit {
+  padding-top: 50px;
+  
+}
+.garis {
+  position: absolute;
+  left: 50%;
+  width: 2px;
+  height: 12vw;
+  background: black;
+}
+.history-title {
+  padding-top: 20px;
+}
+
+}
+
+/* =========================================================
+   🖤 BUTTON
+========================================================= */
+.btn-more {
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-more:hover {
+  background-color: #5a6268;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.jarak {
+  display: flex;
+  flex-direction: column;
+  padding-top: 80px;
+  min-height: 100vh;
+}
+.jarak2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 60px;
+}
+/* =========================================================
+   🏢 ABOUT SECTION
+========================================================= */
+section {
+  min-height: 85vh;
+  padding: 50px 60px;
+}
+
+.company-history {
+  padding: 60px 0;
+}
+
+.about-section {
+  margin: 2px;
+}
+
+.history-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.history-title h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #000;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.title-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.title-logo img {
+  width: 100px;
+  height: auto;
+  transform: rotate(-5deg);
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.title-logo img:hover {
+  transform: scale(1.1) rotate(0deg);
+  filter: drop-shadow(0 0 15px rgba(0, 0, 0, 0.3));
+}
+
+/* =========================================================
+   📖 TEXT STYLING
+========================================================= */
+.text-about {
+  font-size:28px;
+  line-height: 1.6;
+  color: #222;
+  text-align: justify;
+  margin: 0 auto;
+  max-width: 1000px;
+}
+
+.text-about p {
+  margin-bottom: 15px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.text-about p:hover {
+  transform: scale(1.02);
+  opacity: 0.9;
+}
+
+/* =========================================================
+   🖼️ IMAGE LAYOUT
+========================================================= */
+.image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================================================
+   ⚙️ ABOUT FLEX SECTION
+========================================================= */
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.about-wrapper {
+  min-height: 100vh;
+}
+
+.about-section.reverse {
+  flex-direction: row-reverse;
+}
+
+.about-section .text {
+  flex: 1;
+  min-width: 300px;
+  text-align: justify;
+}
+
+.about-section .image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 15px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.about-section .image img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================================================
+   💫 ANIMATION
+========================================================= */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================================================
+   📱 RESPONSIVE LAYOUT
+========================================================= */
+@media (max-width: 768px) {
+  section {
+    padding: 60px 30px;
+  }
+
+  .history-title h1 {
+    font-size: 2.6rem;
+  }
+
+  .title-logo {
+    flex-direction: column;
+  }
+
+  .text-about {
+    padding: 0 10px;
+  }
+
+  .about-section {
+    margin: 25px 0;
+    gap: 20px;
+    flex-direction: column;
+  }
+
+  .image img {
+    max-width: 300px;
+  }
+}
+
+/* product */
+
+#product {
+  scroll-margin-top: 100px; /* biar scroll pas dipanggil ID-nya */
+}
+
+#product .card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+
+#product img {
+  height: 250px;
+  object-fit: contain;
+}
+
+
+/* =========================================================
+   📞 CONTACT SECTION
+========================================================= */
+.contact-section {
+  background-color: #f9f9f9;
+  padding: 100px 70px;
+  text-align: center;
+}
+
+.contact-title h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.contact-title p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 280px;
+  text-align: left;
+}
+
+.contact-info h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.contact-info p {
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  font-size: 1.5rem;
+  margin-right: 15px;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #000;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #000;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 60px 30px;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .contact-title h1 {
+    font-size: 2.4rem;
+  }
+}
+
